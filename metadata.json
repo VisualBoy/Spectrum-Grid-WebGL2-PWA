@@ -1,0 +1,6 @@
+{
+  "name": "SPECTRUM GRID",
+  "description": "Audioreactive 3D FFT displacement spectrum visualizer built in pure WebGL2 with live microphone and local audio file input, mouse orbit controls, and HDR bloom.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

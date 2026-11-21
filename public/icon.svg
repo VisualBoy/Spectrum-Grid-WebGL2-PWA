@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="rainbow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ff2a1a" />
+      <stop offset="18%" stop-color="#ff9f0a" />
+      <stop offset="34%" stop-color="#facc15" />
+      <stop offset="50%" stop-color="#22c55e" />
+      <stop offset="68%" stop-color="#06b6d4" />
+      <stop offset="84%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#c026d3" />
+    </linearGradient>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#020812" />
+      <stop offset="100%" stop-color="#000000" />
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="88" fill="url(#bg)" />
+  <rect x="18" y="18" width="476" height="476" rx="72" fill="none" stroke="#0284c7" stroke-opacity="0.55" stroke-width="4" />
+
+  <!-- Perspective Grid Base & Displaced Spectrum Ridges -->
+  <g fill="none" stroke="url(#rainbow)" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M56 392 L116 320 L168 352 L218 228 L256 132 L294 228 L344 352 L396 320 L456 392" stroke-width="11" />
+    <path d="M48 416 L112 354 L168 378 L220 278 L256 196 L292 278 L344 378 L400 354 L464 416" stroke-width="8" stroke-opacity="0.82" />
+    <path d="M42 440 L108 392 L168 406 L222 332 L256 268 L290 332 L344 406 L404 392 L470 440" stroke-width="6" stroke-opacity="0.62" />
+    <path d="M38 462 L106 430 L168 436 L224 388 L256 344 L288 388 L344 436 L406 430 L474 462" stroke-width="4.5" stroke-opacity="0.42" />
+
+    <!-- Longitudinal Wireframe Lines -->
+    <line x1="256" y1="132" x2="256" y2="344" stroke="#38bdf8" stroke-width="5" stroke-opacity="0.75" />
+    <line x1="218" y1="228" x2="224" y2="388" stroke="#22c55e" stroke-width="4" stroke-opacity="0.65" />
+    <line x1="294" y1="228" x2="288" y2="388" stroke="#3b82f6" stroke-width="4" stroke-opacity="0.65" />
+    <line x1="116" y1="320" x2="106" y2="430" stroke="#f59e0b" stroke-width="4" stroke-opacity="0.65" />
+    <line x1="396" y1="320" x2="406" y2="430" stroke="#a855f7" stroke-width="4" stroke-opacity="0.65" />
+  </g>
+</svg>
