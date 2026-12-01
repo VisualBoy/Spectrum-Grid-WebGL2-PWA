@@ -9,9 +9,7 @@
 
 **Real-time, audioreactive 3D FFT waterfall visualizer built in pure WebGL2 and the Web Audio API for streams live frequency data into a scrolling floating-point GPU displacement texture to sculpt a scrolling 3D wireframe terrain at 60+ FPS**
 
-![Static Badge](https://img.shields.io/badge/demo-SPECTRUM%20GRID-blue?style=for-the-badge&logo=labex&link=https%3A%2F%2Fglitchlab.xyz%2Fapp%2Fspectrum-grid%2F)
-
-
+[![DEMO SPECTRUM GRID](https://img.shields.io/badge/demo-SPECTRUM%20GRID-blue?style=for-the-badge&logo=labex)](https://glitchlab.xyz/app/spectrum-grid/)
 
 <img width="1800" height="960" alt="SPECTRUM GRID Preview" src="https://github.com/user-attachments/assets/a37220ea-ad1b-4fc7-8396-dc0d3dbcad9e" />
 
